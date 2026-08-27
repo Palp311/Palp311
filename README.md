@@ -1,82 +1,93 @@
-<div align="center">
 
-    # 👋 Hi, I'm Paul Alexis Lopez-Perez
-    ### 🌾 PhD Student in Agricultural Sciences & Plant Biotechnology
-    **Pontificia Universidad Católica de Chile (PUC) & Instituto de Investigaciones Agropecuarias (INIA)**
+### 🌾 Investigador Doctoral | Fisiología Vegetal · Estrés Térmico · Multi-Ómica · Ciencia de Datos
 
-    [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--xxxx--xxxx-A6CE39?logo=orcid&logoColor=white)](https://orcid.
-  org/)
-    [![LinkedIn](https://img.shields.io/badge/LinkedIn-Paul_Lopez-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.
-  com/)
-    [![GitHub followers](https://img.shields.io/github/followers/Palp311?label=Follow&style=social)](https://github.
-  com/Palp311)
-    [![Profile Views](https://komarev.com/ghpvc/?username=Palp311&color=00e5bc&style=flat-square&label=Profile+
-  Views)](https://github.com/Palp311)
+**Pontificia Universidad Católica de Chile (PUC)**
 
-    <p align="center">
-      <em>Specializing in Plant Physiology, Heat Stress Resilience, and Multi-Omics Statistical Data Visualization in Durum
-  Wheat (<i>Triticum durum</i> L.).</em>
-    </p>
+[![GitHub](https://img.shields.io/badge/GitHub-Palp311-181717?logo=github&logoColor=white)](https://github.com/Palp311)
+[![Seguidores](https://img.shields.io/github/followers/Palp311?label=Seguidores&style=social)](https://github.com/Palp311)
+[![Visitas](https://komarev.com/ghpvc/?username=Palp311&color=0E7490&style=flat-square&label=Visitas+al+perfil)](https://github.com/Palp311)
 
-    </div>
+<!--enlaces-->
 
-    ---
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0000--0000--0000-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0003-0550-6441)
 
-    ## 🔬 Research & Academic Background
+<br>
 
-    I am an agronomist and doctoral researcher working at the intersection of **plant physiology, statistical genetics, and
-  multi-omic data science**.
+🧬 **Fisiología Vegetal × Multi-Ómica × Ciencia de Datos Reproducible**
 
-    - 🌾 **Primary Doctoral Research:** Deciphering the physiological and biochemical mechanisms conferring heat stress
-  tolerance during anthesis (Zadoks 65) in *Triticum durum* genotypes.
-    - 🧬 **Multi-Omics Data Integration:** Tri-layer integration of **Ionomics** (mineral allocation), **Metabolomics** (GC-
-  MS/LC-MS primary metabolites), and **Transcriptomics** (RNA-seq differential expression) using sparse multivariate
-  algorithms (`sPLS-DA` / `DIABLO`).
-    - 📊 **Reproducible Data Visualization:** Building publication-grade visual workflows in **R**, **Python**, and
-  **Quarto** aligned with *Nature/Cell/Science* standards.
+*Comprendiendo la respuesta al estrés térmico en trigo candeal mediante fisiología, transcriptómica, metabolómica e ionómica.*
 
-    ---
+</div>
 
-    ## 📁 Data Visualization Final Project Architecture (`trigo-candeal-calor-viz`)
+---
 
-    As part of my Data Visualization coursework (AGP3141) and PhD workflows, I structure research compendia following strict
-  open-science reproducibility standards:
+## 🔬 Perfil de Investigación
 
-    ```text
-    trigo-candeal-calor-viz/
-    ├── .gitignore
-    ├── README.md
-    ├── LICENSE
-    ├── _quarto.yml
-    ├── Makefile
-    ├── environment/
-    │   ├── renv.lock                   # R environment lockfile (reproducibility)
-    │   └── requirements.txt            # Python dependencies
-    ├── data/
-    │   ├── 01_raw/                     # Immutable raw datasets (read-only)
-    │   │   ├── ionomica_hojas_z65.csv
-    │   │   ├── metabolitos_gcms.xlsx
-    │   │   ├── recuentos_rnaseq_raw.tsv
-    │   │   └── fisiologia_gas_exchange.csv
-    │   ├── 02_processed/               # Cleaned, normalized & imputed data matrices
-    │   │   ├── multiomics_matched_matrix.rds
-    │   │   └── physiological_indices.csv
-    │   └── metadata/                   # Experimental design & variable dictionary
-    │       ├── diccionario_variables.md
-    │       └── diseno_experimental_split_plot.csv
-    ├── src/
-    │   ├── 01_data_cleaning.R          # Quality control and preprocessing
-    │   ├── 02_exploratory_stats.R      # Mixed models (LMM), ANOVA & normality tests
-    │   ├── 03_multiomics_diablo.R      # Sparse PLS-DA multi-block integration
-    │   └── 04_figures_generator.R      # Vector-based figure export scripts
-    ├── figures/
-    │   ├── exploratory/                # Rapid diagnostic plots (PNG)
-    │   ├── publication_ready/          # Publication-ready vector figures (300 DPI, PDF/SVG)
-    │   │   ├── fig1_fisiologia_calor.pdf
-    │   │   ├── fig2_pca_biplot_multiomico.svg
-    │   │   ├── fig3_circos_correlacion.png
-    │   │   └── fig4_volcano_rnaseq.pdf
-    │   └── biorender_schematics/       # Conceptual schematics & sampling workflows
-    └── reports/
-        ├── report_final_curso.qmd      # Reproducible final report in Quarto
-        └── slides_presentacion.qmd     # Interactive HTML presentation
+Soy investigador doctoral enfocado en la intersección entre la **fisiología vegetal, la biología del estrés, la bioinformática y la ciencia de datos multi-ómica**.
+
+Mi investigación busca comprender cómo diferentes genotipos de trigo candeal (*Triticum durum* L.) responden al **estrés térmico durante la antesis**, integrando información fisiológica, molecular, bioquímica y mineral.
+
+### 🌾 Investigación Doctoral
+
+**Respuesta y tolerancia al estrés térmico durante la antesis (Zadoks 65) en trigo candeal**
+
+Mi trabajo integra diferentes niveles de información biológica:
+
+- 🌿 **Fisiología vegetal** — fotosíntesis, intercambio gaseoso, clorofila y variables asociadas al estrés
+- 🧬 **Transcriptómica** — RNA-seq y expresión diferencial de genes
+- 🧪 **Metabolómica** — cambios metabólicos asociados al estrés térmico
+- ⚛️ **Ionómica** — composición mineral y distribución de nutrientes
+- 📊 **Modelación estadística** — modelos mixtos, estadística multivariada y análisis reproducible
+
+El objetivo es identificar patrones fisiológicos, moleculares y metabólicos asociados con la **tolerancia y resiliencia al estrés térmico en trigo candeal**.
+
+---
+
+## 🧬 Integración Multi-Ómica
+
+Mi estrategia analítica integra diferentes capas de información biológica para estudiar la respuesta de las plantas al estrés térmico.
+
+```text
+                    ESTRÉS TÉRMICO
+                         │
+                         ▼
+                 🌾 Trigo candeal
+                    Zadoks 65
+                         │
+          ┌──────────────┼──────────────┐
+          │              │              │
+          ▼              ▼              ▼
+    Transcriptómica   Metabolómica    Ionómica
+        RNA-seq        GC/LC-MS       ICP-MS/OES
+          │              │              │
+          └──────────────┼──────────────┘
+                         ▼
+                Integración Multi-Ómica
+                 sPLS · sPLS-DA · DIABLO
+                         │
+                         ▼
+               Interpretación fisiológica
+                         │
+                         ▼
+          Identificación de mecanismos de
+              tolerancia al estrés térmico
+```
+---
+## 🌱 Ciencia, datos y curiosidad
+
+*Cada conjunto de datos cuenta una historia; el reto está en saber cómo escucharla.*
+
+🌾 **Plantas** · 🧬 **Biología** · 📊 **Datos** · 💻 **Código** · 🔬 **Ciencia**
+
+### 🔬 Mi forma de hacer ciencia
+
+**Pregunta → Experimento → Datos → Análisis → Conocimiento**
+<br>
+*De la planta al dato, y del dato al conocimiento.*
+<br>
+👨‍🔬 Paul Alexander López Peña
+**Investigación Doctoral · Biotecnología Vegetal · Ciencia de Datos**
+
+⭐ Gracias por visitar mi GitHub
+
+</div>
