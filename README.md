@@ -9,9 +9,7 @@
 [![GitHub followers](https://img.shields.io/github/followers/Palp311?label=Follow&style=social)](https://github.com/Palp311)
 [![Profile Views](https://komarev.com/ghpvc/?username=Palp311&color=00e5bc&style=flat-square&label=Profile+Views)](https://github.com/Palp311)
 
-<p align="center">
-  <em>Specializing in Plant Physiology, Heat Stress Resilience, and Multi-Omics Statistical Data Visualization in Durum Wheat (<i>Triticum durum</i> L.).</em>
-</p>
+*Specializing in Plant Physiology, Heat Stress Resilience, and Multi-Omics Statistical Data Visualization in Durum Wheat (Triticum durum L.).*
 
 </div>
 
@@ -19,11 +17,11 @@
 
 ## 🔬 Research & Academic Background
 
-I am an agronomist and doctoral researcher working at the intersection of **plant physiology, statistical genetics, and multi-omic data science**. 
+I am an agronomist and doctoral researcher working at the intersection of **plant physiology, statistical genetics, and multi-omic data science**.
 
-- 🌾 **Primary Doctoral Research:** Deciphering the physiological and biochemical mechanisms conferring heat stress tolerance during anthesis (Zadoks 65) in *Triticum durum* genotypes.
-- 🧬 **Multi-Omics Data Integration:** Tri-layer integration of **Ionomics** (mineral allocation), **Metabolomics** (GC-MS/LC-MS primary metabolites), and **Transcriptomics** (RNA-seq differential expression) using sparse multivariate algorithms (`sPLS-DA` / `DIABLO`).
-- 📊 **Reproducible Data Visualization:** Building publication-grade visual workflows in **R**, **Python**, and **Quarto** aligned with *Nature/Cell/Science* standards.
+* 🌾 **Primary Doctoral Research:** Deciphering the physiological and biochemical mechanisms conferring heat stress tolerance during anthesis (Zadoks 65) in *Triticum durum* genotypes.
+* 🧬 **Multi-Omics Data Integration:** Tri-layer integration of **Ionomics** (mineral allocation), **Metabolomics** (GC-MS/LC-MS primary metabolites), and **Transcriptomics** (RNA-seq differential expression) using sparse multivariate algorithms (`sPLS-DA` / `DIABLO`).
+* 📊 **Reproducible Data Visualization:** Building publication-grade visual workflows in **R**, **Python**, and **Quarto** aligned with *Nature/Cell/Science* standards.
 
 ---
 
@@ -76,16 +74,14 @@ trigo-candeal-calor-viz/
 ## 🌟 Open Science Inspiration & Quirky Tooling
 
 ### 🏆 Architectural Benchmark: [`mixOmics`](https://github.com/mixOmicsTeam/mixOmics)
-- **Why it inspires my code:** The `mixOmics` repository serves as the gold standard for separating statistical core computation from high-dimensional graphics (`plotIndiv`, `plotVar`, `circosPlot`, `cim`). Its structured S4 architecture, rigorous unit testing (`testthat`), and comprehensive vignettes provide the blueprint for my multi-omic pipelines.
+* **Why it inspires my code:** The `mixOmics` repository serves as the gold standard for separating statistical core computation from high-dimensional graphics (`plotIndiv`, `plotVar`, `circosPlot`, `cim`). Its structured S4 architecture, rigorous unit testing (`testthat`), and comprehensive vignettes provide the blueprint for my multi-omic pipelines.
 
 ### 🎧 Favorite Quirky Package: [`BRRR`](https://github.com/brooke-watson/BRRR)
-- **Audio feedback in R:** An irreverent, hip-hop-powered alternative to `beepr`. With the `skrrrahh()` function, it plays 50+ rap ad-libs (Gucci Mane's *"BRRR!"*, Lil Jon's *"WHAT?!"*, DJ Khaled's *"Another One!"*) the second long-running statistical models or Quarto renders finish executing!
+* **Audio feedback in R:** An irreverent, hip-hop-powered alternative to `beepr`. With the `skrrrahh()` function, it plays 50+ rap ad-libs (Gucci Mane's *"BRRR!"*, Lil Jon's *"WHAT?!"*, DJ Khaled's *"Another One!"*) the second long-running statistical models or Quarto renders finish executing!
 
 ---
 
 ## 🛠️ Computational & Scientific Tech Stack
-
-<div align="center">
 
 | Domain | Technologies & Frameworks |
 | :--- | :--- |
@@ -93,8 +89,6 @@ trigo-candeal-calor-viz/
 | **Data Science & ML (Python)** | `Python` · `pandas` · `scipy` · `statsmodels` · `scanpy` · `Hydra` · `uv` |
 | **Scientific Publishing & Viz** | `Quarto` · `LaTeX` · `BioRender` · `cnsplots` · `SVG / High-DPI PDF` |
 | **Version Control & CI/CD** | `Git` · `GitHub Actions` · `Zotero` · `Linux / Zsh` |
-
-</div>
 
 ---
 
@@ -108,9 +102,9 @@ trigo-candeal-calor-viz/
 ---
 
 ## 📬 Connect & Collaborate
-- 📧 **Institutional Email:** [p.lopez@uc.cl](mailto:p.lopez@uc.cl)
-- 🏢 **Laboratory:** Plant Physiology & Multi-Omics Research Group, PUC Chile / INIA
-- 🐧 **Course Fork:** [Palp311/agp3141-pinguino](https://github.com/Palp311/agp3141-pinguino)
+* 📧 **Institutional Email:** [p.lopez@uc.cl](mailto:p.lopez@uc.cl)
+* 🏢 **Laboratory:** Plant Physiology & Multi-Omics Research Group, PUC Chile / INIA
+* 🐧 **Course Fork:** [Palp311/agp3141-pinguino](https://github.com/Palp311/agp3141-pinguino)
 
 <div align="center">
   <sub><i>"Transforming complex multi-omic biological data into elegant, reproducible visual narratives."</i></sub>
